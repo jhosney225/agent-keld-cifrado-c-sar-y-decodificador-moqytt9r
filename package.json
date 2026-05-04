@@ -1,0 +1,6 @@
+{
+  "name": "agent-keld-cifrado-c-sar-y-decodificador-moqytt9r",
+  "version": "1.0.0",
+  "description": "Proyecto de Keld [Gen8]: cifrado César y decodificador",
+  "main": "index.js"
+}
